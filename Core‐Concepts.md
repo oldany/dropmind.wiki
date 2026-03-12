@@ -1,60 +1,49 @@
 # Core Concepts
 
-Understanding a few core ideas will help you use DropMind more effectively.
+DropMind is built around one simple idea:
+
+> Capture information quickly, organize it later.
+
+Instead of trying to organize things immediately, DropMind lets you drop content into a **temporary inbox** where it can be reviewed later.
 
 ---
 
-## Clipboards
+## Capture Inbox
 
-A **clipboard** is a container that stores notes, links, and text snippets.
+DropMind acts as a **capture layer** between discovery and organization.
 
-Instead of having a single list of copied items, DropMind allows you to create **multiple clipboards**, each dedicated to a specific context.
+Examples of captured items:
 
-Example structure:
+- links found online
+- quick thoughts
+- screenshots
+- images
+- files
 
-Inbox
-Work
-Ideas
-Research
-Links
-
-This helps keep information organized and easier to retrieve later.
+Everything is stored as a **card**.
 
 ---
 
-## Default Clipboard
+## Temporary Storage
 
-The clipboard marked with a ⭐ star is the **default clipboard**.
+DropMind intentionally stays minimal.
 
-When you share content to DropMind from another app or from your browser, the content will be saved to this clipboard.
+Content is usually:
 
-Many users use their default clipboard as a **capture inbox**.
+- reviewed later
+- moved to other tools
+- deleted when no longer needed
 
-Example workflow:
-
-Share → DropMind → Inbox → Organize later
-
----
-
-## Notes
-
-A **note** is a piece of saved content inside a clipboard.
-
-Notes can contain:
-
-* text
-* links
-* copied snippets
-* quick ideas
-
-Notes can be reordered and edited when needed.
+The goal is **speed**, not long-term storage.
 
 ---
 
-## Capture first, organize later
+## What DropMind is NOT
 
-DropMind follows a simple philosophy:
+DropMind is not designed to be:
 
-Capture information quickly and organize it later.
+- a bookmark manager
+- a note-taking application
+- a permanent storage system
 
-This avoids interrupting your workflow and helps you save useful information without friction.
+Instead it acts as a **temporary capture inbox**.
