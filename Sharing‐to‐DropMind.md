@@ -1,50 +1,43 @@
 # Sharing to DropMind
 
-One of the most powerful features of DropMind is the ability to capture content directly from other apps.
+DropMind supports multiple ways to capture content from your devices.
 
 ---
 
-## Sharing from other apps
+## Android Share
 
-Most mobile apps and browsers support the **system share menu**.
+On Android you can send content directly to DropMind using the system share menu.
 
-To send content to DropMind:
+Examples:
 
-1. Select text or open a link
-2. Tap the **Share** button
-3. Choose **DropMind**
+- links from a browser
+- images
+- selected text
 
-The content will be saved automatically.
+Select:
 
----
-
-## Where shared content goes
-
-Shared content is stored in the **default clipboard** (the one marked with ⭐).
-
-Example:
-
-Share from browser → DropMind → Inbox clipboard
+Share → DropMind
 
 ---
 
-## Suggested workflow
+## Apple Shortcuts
 
-Many users use the following workflow:
+On iOS and iPadOS you can use the DropMind Shortcut to send content directly to your server.
 
-Capture quickly during the day → everything goes to the Inbox clipboard.
+This allows capturing:
 
-Later, organize notes into other clipboards if needed.
+- links
+- notes
+- clipboard text
+
+from anywhere on your device.
 
 ---
 
-## Why this is useful
+## Clipboard Capture
 
-This workflow allows you to:
+The fastest method:
 
-* capture ideas instantly
-* save links quickly
-* avoid losing information
-* organize content later when you have time
+Copy → Ctrl + V → Done
 
-DropMind is designed to make **capturing information frictionless**.
+When the input field is not active, DropMind automatically creates a new card.
