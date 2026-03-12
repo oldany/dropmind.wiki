@@ -1,35 +1,34 @@
 # DropMind Wiki
 
-Welcome to the **DropMind documentation**.
+DropMind is a **lightweight self-hosted capture inbox** designed to collect links, notes, images and files quickly from any device.
 
-DropMind is a lightweight clipboard organizer designed to quickly capture text, links, and notes from anywhere and keep them organized in multiple clipboards.
-
-Instead of a single linear clipboard history, DropMind lets you organize your content into **themed clipboards**, making it easier to collect, store, and retrieve information.
-
-Typical uses include:
-
-* saving links to read later
-* collecting research material
-* storing quick notes
-* capturing ideas
-* organizing snippets or copied text
-
-DropMind focuses on **speed and simplicity**: capture first, organize later.
+Instead of sending things to yourself via messaging apps or email, DropMind gives you a **simple temporary inbox** where content can be dropped instantly and reviewed later.
 
 ---
 
-## Main Concepts
+## Wiki Pages
 
-Before using DropMind, it's useful to understand a few key concepts:
+### Getting Started
+Install and run DropMind in seconds.
 
-* **Clipboard** – a container that stores notes and snippets
-* **Default Clipboard** – the clipboard marked with a ⭐ star, used for incoming shares
-* **Quick Capture** – quickly saving content from other apps or the browser
+### Core Concepts
+Understand the philosophy behind the capture inbox workflow.
 
-You can read more in:
+### Sharing to DropMind
+Learn how to capture content from phones and other apps.
 
-* Getting Started
-* Core Concepts
-* Gestures & Actions
-* Sharing to DropMind
+### Keyboard Shortcuts & Gestures
+Speed up your workflow with shortcuts and interactions.
 
+### Tips & Workflow
+Examples of how DropMind fits into everyday use.
+
+---
+
+## Typical Workflow
+
+phone → capture something quickly  
+DropMind → temporary inbox  
+desktop → review or delete
+
+DropMind is designed to make capturing information **frictionless**.
