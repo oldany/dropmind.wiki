@@ -1,51 +1,59 @@
 # Getting Started
 
-DropMind is designed to be simple and fast to use.
+This guide helps you start using DropMind in just a few minutes.
+
+---
+
+## Install with Docker
+
+Clone the repository:
+
+``` bash
+git clone https://github.com/oldany/dropmind
+cd dropmind
+```
+
+Start the stack:
+
+``` bash
+docker compose up -d
+```
+
+Create a `config.js` file inside the `frontend` folder:
+
+``` js
+window.DM_CONFIG = {
+  API_BASE_URL: "http://localhost:8000",
+  API_TOKEN: "your-secure-token"
+};
+```
+
+If running behind HTTPS (reverse proxy), use `https://` for the API URL.
+
+Open your browser:
+
+    http://localhost:8080
+
+That's it.
+
+---
+
+## Create your first card
+
+You can add content by:
+
+- pasting text or a link
+- uploading a file or image
+- sharing content from your phone
+
+Press **Ctrl + Enter** (or **Cmd + Enter**) to send.
+
+---
 
 ## Basic workflow
 
-A typical workflow looks like this:
+DropMind is designed for quick capture:
 
-1. Create clipboards for different contexts
-2. Set one clipboard as the **default**
-3. Share or paste content into DropMind
-4. Organize notes later if needed
+capture → store → review → move or delete
 
----
-
-## Creating clipboards
-
-Clipboards are containers used to organize your content.
-
-Examples:
-
-* Inbox
-* Work
-* Ideas
-* Links to read
-* Personal notes
-
-You can create as many clipboards as you need.
-
----
-
-## Setting the default clipboard
-
-The clipboard marked with a ⭐ star is the **default clipboard**.
-
-This clipboard receives content that is shared to DropMind from other apps.
-
-Many users use their default clipboard as an **Inbox**, where new content arrives before being organized.
-
----
-
-## Capturing information
-
-You can add information to DropMind in different ways:
-
-* manually creating a note
-* copying and pasting text
-* sharing links or text from other apps
-* sharing content from your browser
-
-DropMind is designed for **quick capture**, so you can save information immediately and organize it later.
+Use it as a temporary inbox before organizing content elsewhere.
