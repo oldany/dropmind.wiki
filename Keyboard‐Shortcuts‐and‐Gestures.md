@@ -22,6 +22,7 @@ If the input field is active, paste behaves normally.
 | Ctrl + K / Cmd + K | Focus input field |
 | N | Focus input when not typing |
 | Esc | Remove focus |
+| / | Focus search |
 
 ---
 
