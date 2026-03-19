@@ -128,6 +128,53 @@ Replace:
 
 ---
 
+### ⚠️ Important: Copy & Paste issues
+
+Some text editors (especially on macOS, like TextEdit) may automatically modify characters such as quotes.
+
+This can silently break the bookmarklet.
+
+### Common problem
+
+Editors may convert:
+
+- `"` → `“ ”` (smart quotes)
+
+This will make the bookmarklet **stop working completely**.
+
+---
+
+### Recommended method
+
+To avoid issues:
+
+1. Create a new bookmark in your browser  
+2. Paste the bookmarklet **directly into the bookmark URL field**  
+3. Edit the required values (URL, token, clipboard) **inside the bookmark editor**
+
+👉 Do **not** copy the code into external editors before pasting it.
+
+---
+
+### If it doesn't work
+
+Check that:
+
+- The code starts with `javascript:`  
+- Quotes are standard quotes (`"` or `'`)  
+- The entire code is on a **single line**  
+
+---
+
+### Tip
+
+If you're on macOS:
+
+- Disable “smart quotes” in system settings  
+- Or avoid using TextEdit for editing the bookmarklet
+
+---
+
 ## Usage
 
 ### Save selected text
