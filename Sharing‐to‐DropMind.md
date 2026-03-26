@@ -206,6 +206,41 @@ If you're on macOS:
 
 ---
 
+## ⚠️ Some websites may block the bookmarklet
+
+Some websites (like Wikipedia) enforce strict Content Security Policies (CSP).
+
+This means they block external network requests from the browser, including the request used by the DropMind bookmarklet.
+
+As a result, the bookmarklet may not work on those pages.
+
+---
+
+### Why this happens
+
+The browser prevents the page from sending data to external servers that are not explicitly allowed.
+
+This is a security feature of the website, not a limitation of DropMind.
+
+---
+
+### What you can do
+
+If the bookmarklet doesn't work on a specific site:
+
+- try it on another page (most blogs and articles work normally)
+- copy & paste the content manually
+- use DropMind from another entry point (mobile share, shortcuts, etc.)
+
+---
+
+### Good to know
+
+Most websites work without any issue.  
+This only affects a small number of highly restricted platforms.
+
+---
+
 ## Troubleshooting
 
 ### Nothing happens
