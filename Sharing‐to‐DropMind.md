@@ -55,7 +55,7 @@ This allows capturing:
 - notes
 - clipboard text
 
-from anywhere on your deviceb(see "Find your Clipboard ID" above to change the clipboard during setup).
+from anywhere on your device (see "Find your Clipboard ID" above to change the clipboard during setup).
 
 
 ---
