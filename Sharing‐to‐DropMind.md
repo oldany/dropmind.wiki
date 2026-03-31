@@ -4,6 +4,31 @@ DropMind supports multiple ways to capture content from your devices.
 
 ---
 
+Before using Apple Shortcuts or the bookmarklet, you need your Clipboard ID.
+
+### How to find it
+
+1. Open DropMind
+2. Click on the "DropMind" title at the top
+3. A popup will appear showing:
+   - Clipboard name
+   - Clipboard ID
+   - App version
+
+Use this ID in your integrations.
+
+### Example
+
+Clipboard: Ideas  
+ID: 3
+
+➡️ Use `3` as your target clipboard
+
+> 💡 Tip  
+> The default clipboard has ID `1` and is always available.
+
+---
+
 ## Android Share
 
 On Android you can send content directly to DropMind using the system share menu.
@@ -30,7 +55,8 @@ This allows capturing:
 - notes
 - clipboard text
 
-from anywhere on your device.
+from anywhere on your deviceb(see "Find your Clipboard ID" above to change the clipboard during setup).
+
 
 ---
 
@@ -124,7 +150,7 @@ Replace:
 
 - `YOUR-DROPMIND-URL` → your instance URL  
 - `YOUR_API_TOKEN` → your personal token  
-- `clipboard=1` → optional, change default clipboard  
+- `clipboard=1` → optional, change default clipboard  (see "Find your Clipboard ID" above)
 
 ---
 
