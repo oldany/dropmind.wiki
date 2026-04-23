@@ -31,6 +31,8 @@ If the input field is active, paste behaves normally.
 | Interaction | Result |
 |-------------|--------|
 | Double-click text card | Enter edit mode |
+| Ctrl + Click text card | Enter multi-select mode and select card |
+| Cmd + Click text card | Enter multi-select mode and select card (macOS) |
 | Click link card | Open link in new tab |
 | Click image card | Open image fullscreen |
 
@@ -40,6 +42,16 @@ If the input field is active, paste behaves normally.
 
 | Gesture | Action |
 |--------|--------|
-| Long press text card | Enter edit mode |
+| Double tap text card | Enter edit mode |
+| Long press text card | Enter multi-select mode |
 | Tap image | Open fullscreen image |
 | Share to DropMind | Create card from shared content |
+
+---
+
+## Notes
+
+- On desktop, Ctrl + Click / Cmd + Click instantly enables selection mode.
+- On touch devices, long press activates multi-select mode.
+- Double tap remains the fastest way to edit cards on mobile.
+
